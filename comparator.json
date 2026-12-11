@@ -1,0 +1,6 @@
+{
+  "challenge_module": "FIFN.Challenge",
+  "solution_module": "FIFN.Proofs.Filling.Unconditional",
+  "theorem_names": ["FIFN.Unconditional.theorem1_1"],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}
