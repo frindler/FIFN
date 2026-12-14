@@ -1,5 +1,7 @@
 # Normal and Integral Filling Norms
 
+[![Lean build and proof audit](https://github.com/frindler/FIFN/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/frindler/FIFN/actions/workflows/lean.yml)
+
 Lean 4 formalization of the preprint by Luca Gennaioli, Luca Marinucci, Filip Rindler and Harry Turnbull.
 
 [arXiv:2612.18885v1](https://arxiv.org/abs/2612.18885v1) · [PDF](PAPER.pdf) · [DOI](https://doi.org/10.48550/arXiv.2612.18885)
@@ -70,12 +72,15 @@ lake build
 The first command downloads the pinned mathlib artifacts. The second checks the
 proofs, checks that the statements can be imported on their own, and audits
 axiom dependencies. The allowed axioms are `propext`, `Classical.choice` and
-`Quot.sound`. [GitHub Actions](.github/workflows/lean.yml) runs this build on
-pushes and pull requests.
+`Quot.sound`.
+
+On pushes and pull requests, [GitHub Actions](.github/workflows/lean.yml) runs
+the build and the Comparator check for Theorem 1.1 in separate jobs.
+The badge above shows the combined result on `main`.
 
 ### Check Theorem 1.1 with Comparator
 
-From a fresh checkout on Linux with `elan` and `bubblewrap` installed, run
+On Linux with `elan` and `bubblewrap` installed, run
 
 ```sh
 lake comparator
@@ -96,6 +101,7 @@ current definitions. Its `sorry` marks the proof to be supplied. The
 [Comparator configuration](comparator.json) checks the [unconditional proof](FIFN/Proofs/Filling/Unconditional.lean)
 under the same theorem name and permits only the three axioms listed above.
 Young’s estimate enters through its proof in the project.
+The automated check uses the challenge and configuration from the same revision as the proof.
 When checking a contributed proof, use the challenge, its imported definitions
 and the Comparator configuration from the agreed revision.
 

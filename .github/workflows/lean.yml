@@ -22,3 +22,33 @@ jobs:
           lean --version
           lake exe cache get
           lake build
+
+  comparator:
+    name: Compare Theorem 1.1 with the challenge
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install elan and Bubblewrap
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan bubblewrap
+      - name: Check the Comparator sandbox
+        run: |
+          # Ubuntu 24.04 can restrict user namespaces. Grant them to bwrap alone.
+          if bwrap --unshare-all --ro-bind / / -- /usr/bin/true 2>/dev/null; then
+            exit 0
+          fi
+          sudo apparmor_parser -r <<'EOF'
+          abi <abi/4.0>,
+          /usr/bin/bwrap flags=(unconfined) {
+            userns,
+          }
+          EOF
+          bwrap --unshare-all --ro-bind / / -- /usr/bin/true
+      - name: Fetch mathlib artifacts
+        run: lake exe cache get
+      - name: Check Theorem 1.1 with Comparator
+        run: lake comparator
