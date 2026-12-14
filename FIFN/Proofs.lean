@@ -28,4 +28,4 @@ public import FIFN.Proofs.Filling.Paper
 public import FIFN.Proofs.Filling.Unconditional
 public import FIFN.Proofs.Slicing.NormalSlices
 
-/-! # Proofs for Normal and integral filling norms -/
+/-! # Proofs for Normal and Integral Filling Norms -/

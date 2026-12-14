@@ -1,12 +1,16 @@
-# Normal and integral filling norms
+# Normal and Integral Filling Norms
 
-Lean 4 formalization of the [manuscript submitted to arXiv](PAPER.pdf)
-by Luca Gennaioli, Luca Marinucci, Filip Rindler and Harry Turnbull, dated 11 December 2026.
+Lean 4 formalization of the preprint by Luca Gennaioli, Luca Marinucci, Filip Rindler and Harry Turnbull.
 
-**[Read the challenge for Theorem 1.1](FIFN/Challenge.lean).**
-The [16 numbered results outside Applications](FIFN/Statements/Manuscript.lean) follow the order of the paper.
-[DIFFERENCES.md](DIFFERENCES.md) records the
-compact-support convention and the differences between the manuscript and the Lean proofs.
+[arXiv:2612.18885v1](https://arxiv.org/abs/2612.18885v1) · [PDF](PAPER.pdf) · [DOI](https://doi.org/10.48550/arXiv.2612.18885)
+
+**Theorem 1.1** bounds the integral filling norm of an integral boundary
+in Euclidean space by a dimensional constant times its normal filling norm.
+**[Read the Lean challenge for Theorem 1.1](FIFN/Challenge.lean).**
+
+The [16 formalized statements](FIFN/Statements/Manuscript.lean) follow the numbering of the preprint.
+Only the applications (Corollaries 1.6–1.8) are omitted.
+[DIFFERENCES.md](DIFFERENCES.md) explains the compact-support convention and compares the proofs.
 
 The proofs of results 1.1–1.5 and Proposition 2.2 use the
 [cubical proof of Young’s mod-two estimate](FIFN/Proofs/Young/GroupLift.lean).
@@ -95,10 +99,15 @@ Young’s estimate enters through its proof in the project.
 When checking a contributed proof, use the challenge, its imported definitions
 and the Comparator configuration from the agreed revision.
 
-## Credits and sharing
+## Citation and credits
+
+The preprint cites this repository as reference [11]. [CITATION.cff](CITATION.cff)
+gives the citation details for the formalization and the preprint.
 
 The Lean translation was prepared with AI assistance and used
 [A-free-measures](https://github.com/scottnarmstrong/A-free-measures) as a reference
-for definitions. The manuscript’s AI declaration refers to the [original AI-generated proof draft](FIFN_by_AI.pdf).
+for definitions. The preprint’s AI declaration refers to the
+[original AI-generated draft of the proof of Theorem 1.4](FIFN_by_AI.pdf).
+
 Public distribution requires agreement on software credits, licensing and
-permission to distribute the manuscript.
+permission to distribute the preprint.

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the Lean formalization and its associated preprint as appropriate."
+type: software
+title: "Normal and Integral Filling Norms: Lean 4 formal verification"
+repository-code: "https://github.com/frindler/FIFN"
+authors:
+  - family-names: Gennaioli
+    given-names: Luca
+  - family-names: Marinucci
+    given-names: Luca
+  - family-names: Rindler
+    given-names: Filip
+  - family-names: Turnbull
+    given-names: Harry
+references:
+  - type: generic
+    title: "Normal and Integral Filling Norms"
+    authors:
+      - family-names: Gennaioli
+        given-names: Luca
+      - family-names: Marinucci
+        given-names: Luca
+      - family-names: Rindler
+        given-names: Filip
+      - family-names: Turnbull
+        given-names: Harry
+    year: 2026
+    notes: "Preprint, arXiv:2612.18885v1 [math.DG]."
+    doi: "10.48550/arXiv.2612.18885"
+    url: "https://arxiv.org/abs/2612.18885v1"

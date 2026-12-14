@@ -4,9 +4,10 @@ public import FIFN.Definitions.CoarseningHomotopy
 public import FIFN.Definitions.FlatChains
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
-/-! # Numbered results of Normal and integral filling norms
+/-! # Numbered results of Normal and Integral Filling Norms
 
-L. Gennaioli, L. Marinucci, F. Rindler and H. Turnbull, 11 December 2026.
+L. Gennaioli, L. Marinucci, F. Rindler and H. Turnbull, [arXiv:2612.18885v1](https://arxiv.org/abs/2612.18885v1).
+The numbering follows the preprint and omits the applications (Corollaries 1.6–1.8).
 Constants are quantified before the chains and scales. -/
 
 @[expose] public section
